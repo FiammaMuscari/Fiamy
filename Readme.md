@@ -1,3 +1,5 @@
+
+
 # 🎧 Fiamy MP3 YouTube Player
 
 https://github.com/user-attachments/assets/527a1af5-66ef-4c0c-b44b-d12c9d5a331a
@@ -47,6 +49,7 @@ Debian/Ubuntu package:
 
 ```bash
 sudo apt install ./fiamy_1.0.2_ubuntu-debian-bundled_amd64.deb
+fiamy
 ```
 
 Portable Linux bundle:
